@@ -1,0 +1,308 @@
+*{
+    padding: 0;
+margin: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    width: 100%;
+    height: 70px;
+    background-color: #c83cff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+   
+}
+.logo{
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+
+}
+.nav-btn{
+    color: white;
+    text-decoration: none;
+    border: 1px solid #c83cff;
+    border-radius: 20px;
+    padding: 9px 18px;
+    font-size: 12px;
+    background-color: #0b111c;
+}
+.nav-btn:hover{
+    background-color: #c83cff;
+}
+.hero{
+    background-color: black;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 60px 7%;
+}
+.hero-content{
+    width: 50%;
+    z-index:2;
+}
+.intro{
+    color: white;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+.hero h1 {
+color: white;
+font-size: 45px;
+line-height: 1.1;
+margin-bottom: 15px;
+}
+.hero h1 span{
+    color: #b8bec8;
+}
+.hero h2{
+    color: white;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.hero-buttons{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.hero-buttons a{
+    text-decoration: none;
+    border-radius: 50px;
+    gap: 14px;
+    margin-top: 25px;
+    margin-bottom: 28px;
+    padding: 7px;
+    
+}
+.hero-buttons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0;
+    margin-bottom: 28px;
+}
+.work-btn{
+    background-color: #c83cff;
+    color: white;
+    font-weight: 600px;
+    border: 1px solid #c83cff;
+}
+.contact-btn{
+    background-color: transparent;
+    color: white;
+    border: 1px solid #777;
+    display: inline-flex;
+    color: #c83cff;
+
+}
+.contact-btn:hover{
+    background-color: white;
+}
+.work-btn:hover{
+    background-color:black ;
+}
+.intro{
+    color: #b5bbc5;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 450px;
+    margin-bottom: 15px;
+}
+.hero-image{
+justify-content: center;
+    display: flex;
+    width: 45%;
+    align-items: center;
+}
+.hero-image img{
+    width:300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+     background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-right: 50%;
+}
+
+.about{
+background-color: black;
+color: white;
+
+}
+.about-me{
+    color: #c83cff;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    justify-content: center;
+    display: flex;
+
+}
+.about h2{
+    font-size: 40px;
+    margin-bottom: 15px;
+
+}
+.about-text{
+    justify-content: center;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+.about-text p{
+    margin-bottom: 30px;
+}
+.about-btn{
+ background-color: transparent;
+    color: #c83cff;
+    border: 1px solid #777;
+    padding:15px 30px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.about-btn:hover{
+    background-color: white;
+}
+
+
+.skills{
+    text-align: center;
+    padding: 80px 20px;
+    min-height: 600px;
+}
+.title{
+    color: #c83cff;
+    font-size: 18px;
+    font-weight: bold;
+}
+.skills h1{
+    font-size: 40px;
+    margin: 30px 30px;
+}
+.skill-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+
+.skill-card{
+    width: 220px;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    color: black;
+}
+.skill-card h3{
+    color: #c83cff;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-section{
+    width: 100%;
+    min-height: calc(100vh-82px);
+    padding: 110px 20px 100px;
+}
+.contact-heading{
+    text-align: center;
+    margin-bottom: 80px;
+}
+.small-heading{
+    color: #c83cff;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+.h1{
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.underline{
+    width: 75px;
+    height: 4px;
+    background-color: #c83cff;
+    margin: 0 auto 35px;
+}
+.intro-text{
+    color: gainsboro;
+    font-size: 21px;
+    line-height: 1.6;
+}
+.contact-form{
+    padding: 30px;
+    max-width: 400px;
+    margin: 0 auto;
+
+}
+.form-group{
+    margin-bottom: 38px;
+}
+.form-group label{
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+.form-group input{
+    width: 100%;
+    border: 1px solid #d9dce1;
+    border-radius: 8px;
+    padding: 18px;
+    font-size: 17px;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 65px;
+    box-sizing: border-box;
+    
+}
+.form-group textarea{
+      width: 100%;
+    border: 1px solid #d9dce1;
+    border-radius: 8px;
+    padding: 18px;
+    font-size: 17px;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 65px;
+}
+.contact-form button{
+
+    width: 50%;
+    height: 62px;
+    border: none;
+    border-radius: 15px;
+    background-color: #c83cff;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.contact-form button:Hover{
+    background-color:white ;
+}
